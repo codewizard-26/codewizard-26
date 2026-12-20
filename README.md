@@ -33,8 +33,6 @@
 
 I’m a software engineer in the making, driven by ambitious ideas and the challenge of turning them into real, scalable products. I enjoy exploring the intersection of **software, AI, cybersecurity, and intelligent systems**.
 
-- 🔭 Currently building: **[Internship-tracker](https://github.com/codewizard-26/Internship-tracker)** and **[Yashas](https://github.com/codewizard-26/Yashas)**
-- 📚 Currently learning / exploring: **Full-stack engineering, DSA & system design, and cybersecurity**
 - 🎯 Working towards: **Becoming a high-impact software engineer who can build technically strong products from idea to scale**
 - 💬 Motto: *"Stay curious. Think big. Build relentlessly."*
 
